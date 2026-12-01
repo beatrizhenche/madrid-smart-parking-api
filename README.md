@@ -307,11 +307,37 @@ Abrir http://localhost:8000/docs para consultar los endpoints. Para detener el c
 
 Se ha comprobado el funcionamiento de la API y de la predicción por nombre dentro del contenedor Docker.
 
-## 12. Despliegue
+## 12. Despliegue en Render
 
-El despliegue público está previsto en Render. La variable de entorno `API_KEY` se configurará directamente en la plataforma, con una clave diferente de la utilizada en local.
+La API está desplegada en Render mediante Docker, utilizando
+el repositorio de GitHub como fuente del código.
 
-La URL pública del servicio, la documentación Swagger y el endpoint de salud se añadirán a este apartado una vez completado y comprobado el despliegue.
+### Enlaces de acceso
+
+- [Documentación interactiva Swagger](https://madrid-smart-parking-api.onrender.com/docs)
+- [Estado del servicio](https://madrid-smart-parking-api.onrender.com/health)
+- [Listado de aparcamientos](https://madrid-smart-parking-api.onrender.com/v1/aparcamientos)
+
+### Configuración del despliegue
+
+- Plataforma: Render.
+- Entorno de ejecución: Docker.
+- Rama: main.
+- Puerto: 8000.
+- Health Check: /health.
+- Plan: gratuito.
+- Despliegue automático al actualizar el repositorio.
+
+La API key se ha generado y configurado como variable de
+entorno en Render, evitando almacenar credenciales en el
+código o en el repositorio.
+
+La clave se facilitará de forma privada al profesor para
+que pueda comprobar el endpoint protegido.
+
+Al utilizar el plan gratuito de Render, el servicio puede
+entrar en reposo tras un periodo de inactividad. Por este
+motivo, la primera petición puede tardar más de lo habitual.
 
 ## 13. Limitaciones y posibles mejoras
 
