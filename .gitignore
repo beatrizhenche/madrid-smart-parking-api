@@ -1,0 +1,17 @@
+# Entorno virtual
+.venv/
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+
+# Caché de herramientas
+.pytest_cache/
+.ruff_cache/
+
+# Variables de entorno
+.env
+.env.*
+
+# Histórico original de gran tamaño
+historico_aparcamientos.json
